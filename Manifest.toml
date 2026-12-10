@@ -1,0 +1,15 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.13.5"
+manifest_format = "2.1"
+project_hash = "81231c3a2215cdf7f2b01531225f322ee139a91c"
+
+[[deps.AudioTags]]
+deps = ["Base64"]
+path = "."
+uuid = "6213b6aa-fd95-4979-9ca2-e4e8121d1afc"
+version = "0.1.0"
+
+[[deps.Base64]]
+uuid = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
+version = "1.11.0"
